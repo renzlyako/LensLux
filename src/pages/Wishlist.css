@@ -1,9 +1,8 @@
-/* ===== FAVORITES PAGE ===== */
 .fav-page {
   min-height: 100vh;
   background: #f5f6fa;
   padding: 2rem;
-  padding-top: 7rem; /* account for fixed navbar */
+  padding-top: 7rem; 
 }
 
 /* ── Header ── */
