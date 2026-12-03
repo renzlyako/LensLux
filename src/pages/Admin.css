@@ -4,7 +4,7 @@
 }
 
 .admin-layout {
-  display: flex;              /* ← flex not grid */
+  display: flex;              
   min-height: 100vh;
   background: #f5f6fa;
 }
@@ -156,10 +156,10 @@
 
 /* ── Main content ── */
 .admin-main {
-  margin-left: 220px;       /* ← matches sidebar width exactly */
+  margin-left: 220px;       
   padding: 2rem 2.5rem;
   flex: 1;
-  min-width: 0;             /* ← KEY: allows flex child to shrink */
+  min-width: 0;             
   overflow-x: hidden;
 }
 
